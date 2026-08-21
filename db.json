@@ -1,0 +1,126 @@
+{
+  "consoles": [
+    {
+      "nome": "PlayStation 5 Pro",
+      "fabricante": "Sony",
+      "anoLancamento": 2024,
+      "preco": 5500,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nome": "Xbox Series X",
+      "fabricante": "Microsoft",
+      "anoLancamento": 2020,
+      "preco": 4300
+    },
+    {
+      "id": "3",
+      "nome": "Nintendo Switch",
+      "fabricante": "Nintendo",
+      "anoLancamento": 2017,
+      "preco": 2200
+    },
+    {
+      "id": "4",
+      "nome": "PlayStation 4",
+      "fabricante": "Sony",
+      "anoLancamento": 2013,
+      "preco": 1800
+    },
+    {
+      "id": "WKc0YWWg4oE"
+    },
+    {
+      "id": "TRMubTI33Ys"
+    },
+    {
+      "id": "UrcU6-erBz0"
+    },
+    {
+      "id": "llKoaJDBMjI"
+    },
+    {
+      "nome": "Nintendo Switch OLED",
+      "fabricante": "Nintendo",
+      "anoLancamento": 2021,
+      "preco": 2600,
+      "id": "QDk3AaiE7Ks"
+    }
+  ],
+  "jogos": [
+    {
+      "id": "1",
+      "titulo": "God of War Ragnarok",
+      "genero": "Ação/Aventura",
+      "consoleId": "1",
+      "preco": 299.99
+    },
+    {
+      "id": "2",
+      "titulo": "Halo Infinite",
+      "genero": "Tiro em Primeira Pessoa",
+      "consoleId": "2",
+      "preco": 249.99
+    },
+    {
+      "id": "3",
+      "titulo": "The Legend of Zelda: Tears of the Kingdom",
+      "genero": "Aventura",
+      "consoleId": "3",
+      "preco": 349.99
+    },
+    {
+      "id": "4",
+      "titulo": "Spider-Man 2",
+      "genero": "Ação",
+      "consoleId": "1",
+      "preco": 349.99
+    },
+    {
+      "id": "5",
+      "titulo": "Hades",
+      "genero": "Roguelike",
+      "consoleId": null,
+      "preco": 73.99
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "nome": "Carlos Silva",
+      "email": "carlos@email.com",
+      "idade": 25,
+      "vip": true
+    },
+    {
+      "id": "2",
+      "nome": "Ana Souza",
+      "email": "ana@email.com",
+      "idade": 30,
+      "vip": false
+    },
+    {
+      "id": "3",
+      "nome": "Marcos Oliveira",
+      "email": "marcos@email.com",
+      "idade": 22,
+      "vip": true
+    },
+    {
+      "id": "4",
+      "nome": "Beatriz Lima",
+      "email": "beatriz@email.com",
+      "idade": 27,
+      "vip": false
+    },
+    {
+      "id": "5",
+      "nome": "Lucas Mendes",
+      "email": "lucas@email.com",
+      "idade": 35,
+      "vip": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
